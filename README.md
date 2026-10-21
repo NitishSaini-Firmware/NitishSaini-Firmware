@@ -10,7 +10,7 @@ Recent ECE graduate focused on bare-metal C programming and low-level microcontr
 
 ### Engineering Portfolio
 
-**1. Deterministic Custom Memory Allocator (Bare-Metal C)**
+**1. [Deterministic Custom Memory Allocator (Bare-Metal C)](https://github.com/NitishSaini-Firmware/bare-metal-memory-pool)**
 * Built an O(1), zero-fragmentation fixed-block memory manager (1024B pool / 32B blocks) to bypass standard `stdlib.h` heap fragmentation.
 * Enforced strict 4-byte natural word alignment (`_Alignas(4)`) for 32-bit CPU safety, preventing unaligned memory HardFault exceptions.
 * Implemented hardware critical sections (`ENTER_CRITICAL()`) and `volatile` registry management to guarantee atomic execution and prevent ISR preemption race conditions.
