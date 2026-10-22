@@ -20,4 +20,6 @@ Recent ECE graduate focused on bare-metal C programming and low-level microcontr
 * **Phase 1 (Current):** Deep-diving into Advanced C Pointers (Function Pointers & Callbacks) for event-driven embedded state machines.
 * **Phase 2 (Upcoming):** Developing custom, No-HAL SPI and I2C peripheral sensor drivers from scratch using bare-metal register maps.
 
-📫 **Reach out:** 
+📫 **Reach out:** www.linkedin.com/in/nitishsainifirmware
+
+
